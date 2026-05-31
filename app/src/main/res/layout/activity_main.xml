@@ -17,13 +17,13 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintDimensionRatio="1:1">
 
-        <com.example.fftt01.FFTHeatMapView
+        <com.example.fftt01a.FFTHeatMapView
             android:id="@+id/fftHeatMap"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:background="#111111" />
 
-        <com.example.fftt01.CropOverlayView
+        <com.example.fftt01a.CropOverlayView
             android:id="@+id/cropOverlay"
             android:layout_width="match_parent"
             android:layout_height="match_parent"

@@ -60,7 +60,7 @@
             style="@style/Widget.MaterialComponents.Button.UnelevatedButton" />
     </LinearLayout>
 
-    <com.example.fftt01.WaveletView
+    <com.example.fftt01a.WaveletView
         android:id="@+id/waveletView"
         android:layout_width="0dp"
         android:layout_height="0dp"

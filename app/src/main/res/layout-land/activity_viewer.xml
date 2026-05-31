@@ -6,7 +6,7 @@
     android:background="#000000"
     android:fitsSystemWindows="true">
 
-    <com.example.fftt01.FFTHeatMapView
+    <com.example.fftt01a.FFTHeatMapView
         android:id="@+id/viewerFft"
         android:layout_width="0dp"
         android:layout_height="0dp"
